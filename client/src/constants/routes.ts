@@ -14,6 +14,8 @@ export const ROUTES = {
   OFFERS: "/offers",
   DELIVERY_INFO: "/delivery-info",
   RETURN_REFUND: "/return-refund",
+  INTERNSHIP: "/internship",
+  INTERNSHIP_PROGRAMS: "/internship/internships",
   LOADER: "/loader",
   RIDER: {
     ROOT: "/rider",

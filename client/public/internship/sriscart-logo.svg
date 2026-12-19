@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sriscartGrad" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <linearGradient id="sriscartShine" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#sriscartGrad)" />
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#sriscartShine)" />
+  <path
+    d="M42.5 21.5C42 18.8 39.2 17 35.5 17H26.5C21.8 17 18.5 19.6 18.5 23.6C18.5 27.6 21.8 29.8 27.2 31L36.8 33C41.8 34.1 45 36.5 45 40.8C45 45.2 41.3 48 35.8 48H26C21.8 48 19 46 18.5 43"
+    stroke="#FFFFFF"
+    stroke-width="4.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="42.5" cy="21.5" r="3.4" fill="#38BDF8" stroke="#FFFFFF" stroke-width="1.6" />
+  <circle cx="18.5" cy="43" r="3.4" fill="#A5B4FC" stroke="#FFFFFF" stroke-width="1.6" />
+</svg>

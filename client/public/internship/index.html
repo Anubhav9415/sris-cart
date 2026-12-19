@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sriscart Technologies Pvt. Ltd. | AI-Native Software Development Company</title>
+  <meta name="description"
+    content="Sriscart Technologies Pvt. Ltd. is an AI-native software development company building custom web, mobile, desktop, AI, and automation software solutions." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Sriscart Technologies Pvt. Ltd. | AI-Native Software Development Company" />
+  <meta property="og:description"
+    content="Custom web, mobile, desktop, AI, and automation software built by Sriscart Technologies Pvt. Ltd." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://sriscart.live/internship/sriscart-logo.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/internship/sriscart-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/internship/style.css" />
+</head>
+
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div id="nav-overlay" class="nav-overlay"></div>
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" onclick="window.scrollTo({top:0,behavior:'smooth'}); return false;" class="nav-logo" aria-label="Sriscart Technologies Pvt. Ltd. Home">
+        <img src="/internship/sriscart-logo.svg" alt="Sriscart Technologies Pvt. Ltd. Logo" class="brand-icon-img" />
+        <span class="brand-wordmark">
+          <span class="brand-name">Sriscart</span>
+          <span class="brand-sub">TECHNOLOGIES PVT. LTD.</span>
+        </span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <button class="nav-link" onclick="scrollToSection('about')" id="nav-about" data-target="about">About</button>
+        <button class="nav-link" onclick="scrollToSection('services')" id="nav-services" data-target="services">Services</button>
+        <button class="nav-link" onclick="scrollToSection('why-us')" id="nav-whyus" data-target="why-us">Why Us</button>
+        <a href="/internship/internships.html" class="nav-link" id="nav-internships">Internships</a>
+        <button class="nav-link" onclick="scrollToSection('contact')" id="nav-contact" data-target="contact">Contact</button>
+      </div>
+      <div class="nav-actions">
+        <a href="#contact" class="btn-quote" onclick="scrollToSection('contact'); return false;" id="quote-btn">Get a Quote</a>
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMobileMenu()">
+          <i class="fas fa-bars" id="hamburger-icon"></i>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu-inner">
+        <button class="mobile-nav-link" onclick="scrollToSection('about'); closeMobileMenu();" id="mob-about" data-target="about">About</button>
+        <button class="mobile-nav-link" onclick="scrollToSection('services'); closeMobileMenu();" id="mob-services" data-target="services">Services</button>
+        <button class="mobile-nav-link" onclick="scrollToSection('why-us'); closeMobileMenu();" id="mob-whyus" data-target="why-us">Why Us</button>
+        <a href="/internship/internships.html" class="mobile-nav-link" onclick="closeMobileMenu()" id="mob-internships">Internships</a>
+        <button class="mobile-nav-link" onclick="scrollToSection('contact'); closeMobileMenu();" id="mob-contact" data-target="contact">Contact</button>
+        <button class="mobile-cta" onclick="scrollToSection('contact'); closeMobileMenu();" id="mob-cta">Get a Quote</button>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow-2" aria-hidden="true"></div>
+      <div class="hero-container">
+        <div class="hero-badge"><span class="badge-dot"></span><span>AI-Native Software Development</span></div>
+        <h1 class="hero-title">
+          We turn your <span class="highlight-word">ideas<svg class="underline-svg" aria-hidden="true"
+              viewBox="0 0 220 12" fill="none">
+              <path d="M2 9C50 2 165 2 218 8" stroke="url(#grad1)" stroke-width="3.5" stroke-linecap="round" />
+              <defs>
+                <linearGradient id="grad1" x1="0" y1="0" x2="220" y2="0">
+                  <stop offset="0%" stop-color="#0EA5E9" />
+                  <stop offset="100%" stop-color="#6366F1" />
+                </linearGradient>
+              </defs>
+            </svg></span> into software.
+          <span class="hero-subtitle-line">Because we are your <span class="gradient-text">AI-Powered Tech
+              Partner</span>.</span>
+        </h1>
+        <p class="hero-description">From concept to production, we design and engineer intelligent digital products
+          powered by cutting-edge AI built to scale, perform, and make a real impact.</p>
+        <div class="hero-cta-group">
+          <a href="#contact" class="btn-primary" onclick="scrollToSection('contact'); return false;"
+            id="hero-connect-btn"><span>Get Connected</span><svg class="btn-icon" viewBox="0 0 20 20" fill="none">
+              <path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg></a>
+          <a href="#services" class="btn-secondary" onclick="scrollToSection('services'); return false;"
+            id="hero-services-btn">Our Services</a>
+          <a href="#about" class="btn-secondary" onclick="scrollToSection('about'); return false;"
+            id="hero-about-btn">About Us</a>
+        </div>
+        <div class="stats-bar" id="stats-section">
+          <div class="stat-item">
+            <div class="stat-num-wrap"><span class="stat-number" data-target="50">0</span><span
+                class="stat-suffix">+</span></div><span class="stat-label">Projects Delivered</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <div class="stat-num-wrap"><span class="stat-number" data-target="30">0</span><span
+                class="stat-suffix">+</span></div><span class="stat-label">Happy Clients</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <div class="stat-num-wrap"><span class="stat-number" data-target="5">0</span><span
+                class="stat-suffix">+</span></div><span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <div class="stat-num-wrap"><span class="stat-number" data-target="100">0</span><span
+                class="stat-suffix">%</span></div><span class="stat-label">Code Ownership</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-fade-bottom" aria-hidden="true"></div>
+    </section>
+    <section id="about" class="about-section scroll-mt-24">
+      <div class="section-container">
+        <div class="about-grid">
+          <div class="about-text reveal-left">
+            <div class="section-badge"><i class="fas fa-building"></i><span>Who We Are</span></div>
+            <h2 class="section-title">Building the Future with <span class="gradient-text">AI at the Core</span></h2>
+            <p class="about-desc">Sriscart Technologies Pvt. Ltd. is an AI-native software development company. We engineer intelligent
+              systems that learn, adapt, and evolve with your business. Every product we create has AI woven into its
+              DNA.</p>
+            <p class="about-desc">Founded on the principle that technology should empower people, we partner with
+              startups and enterprises to turn bold ideas into production-ready digital products.</p>
+            <div class="about-tags">
+              <span class="tag"><i class="fas fa-brain"></i> AI-First Approach</span>
+              <span class="tag"><i class="fas fa-shield-alt"></i> Enterprise Security</span>
+              <span class="tag"><i class="fas fa-rocket"></i> Fast Delivery</span>
+              <span class="tag"><i class="fas fa-code"></i> Clean Architecture</span>
+            </div>
+          </div>
+          <div class="about-visual reveal-right">
+            <div class="about-card-grid">
+              <div class="about-mini-card" id="mini-card-1">
+                <div class="mini-card-icon blue-grad"><i class="fas fa-microchip"></i></div>
+                <div>
+                  <div class="mini-card-title">AI Integration</div>
+                  <div class="mini-card-sub">GPT, Vision, NLP</div>
+                </div>
+              </div>
+              <div class="about-mini-card" id="mini-card-2">
+                <div class="mini-card-icon green-grad"><i class="fas fa-cloud"></i></div>
+                <div>
+                  <div class="mini-card-title">Cloud Native</div>
+                  <div class="mini-card-sub">AWS, GCP, Azure</div>
+                </div>
+              </div>
+              <div class="about-mini-card" id="mini-card-3">
+                <div class="mini-card-icon orange-grad"><i class="fas fa-mobile-alt"></i></div>
+                <div>
+                  <div class="mini-card-title">Mobile Apps</div>
+                  <div class="mini-card-sub">iOS &amp; Android</div>
+                </div>
+              </div>
+              <div class="about-mini-card" id="mini-card-4">
+                <div class="mini-card-icon purple-grad"><i class="fas fa-cogs"></i></div>
+                <div>
+                  <div class="mini-card-title">Automation</div>
+                  <div class="mini-card-sub">RPA &amp; Workflows</div>
+                </div>
+              </div>
+            </div>
+            <div class="floating-ai-badge" id="ai-badge">
+              <div class="ai-badge-inner"><i class="fas fa-robot ai-badge-icon"></i>
+                <div>
+                  <div class="ai-badge-title">AI-Native</div>
+                  <div class="ai-badge-sub">Every product we build</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="why-us" class="why-section scroll-mt-24">
+      <div class="section-container">
+        <div class="section-header">
+          <div class="section-badge"><i class="fas fa-star"></i><span>Our Edge</span></div>
+          <h2 class="section-title">Why Choose <span class="gradient-text">Sriscart Technologies Pvt. Ltd.</span>?</h2>
+          <p class="section-desc">We cut through confusing agency jargon and bloated bills to deliver reliable,
+            AI-powered custom software engineered for your success.</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal" id="why-card-1">
+            <div class="why-card-icon"><i class="fas fa-brain"></i></div>
+            <h3 class="why-card-title">AI-First Development</h3>
+            <p class="why-card-desc">Every product we build has AI embedded at its core making your software smarter
+              from day one with intelligent automation and predictive analytics.</p>
+          </div>
+          <div class="why-card reveal" id="why-card-2">
+            <div class="why-card-icon"><i class="fas fa-hand-holding-usd"></i></div>
+            <h3 class="why-card-title">Fair, Transparent Pricing</h3>
+            <p class="why-card-desc">No corporate agency markups or surprise invoices. Just clear, milestone-based
+              pricing tailored to startup and founder budgets.</p>
+          </div>
+          <div class="why-card reveal" id="why-card-3">
+            <div class="why-card-icon"><i class="fas fa-bolt"></i></div>
+            <h3 class="why-card-title">Fast Builds, 100% Yours</h3>
+            <p class="why-card-desc">We move quickly from concept to launch. When delivered, you own 100% of your source
+              code and intellectual property with zero vendor lock-in.</p>
+          </div>
+          <div class="why-card reveal" id="why-card-4">
+            <div class="why-card-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3 class="why-card-title">Enterprise-Grade Security</h3>
+            <p class="why-card-desc">Security is never an afterthought. We build systems with end-to-end encryption,
+              zero-trust architecture, and compliance-ready frameworks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="services" class="services-section scroll-mt-24">
+      <div class="section-container">
+        <div class="section-header">
+          <div class="section-badge"><i class="fas fa-layer-group"></i><span>What We Build</span></div>
+          <h2 class="section-title">End-to-End <span class="gradient-text">Software Solutions</span></h2>
+          <p class="section-desc">From concept to deployment, we build intelligent software that scales with your
+            business</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal" id="svc-card-1">
+            <div class="service-icon blue-grad"><i class="fas fa-mobile-alt"></i></div>
+            <h3 class="service-title">Mobile Apps</h3>
+            <p class="service-desc">Native and cross-platform mobile applications for iOS and Android. Beautiful UI,
+              seamless UX, and robust performance with AI-powered features.</p>
+            <div class="service-tags"><span>React Native</span><span>Flutter</span><span>Swift</span></div><a
+              href="#contact" class="service-link" onclick="scrollToSection('contact'); return false;"
+              id="svc-link-1">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="service-card reveal" id="svc-card-2">
+            <div class="service-icon green-grad"><i class="fas fa-laptop-code"></i></div>
+            <h3 class="service-title">Web Applications</h3>
+            <p class="service-desc">Scalable, secure, and responsive web applications built with modern frameworks. From
+              dashboards to full SaaS platforms with AI capabilities.</p>
+            <div class="service-tags"><span>React</span><span>Next.js</span><span>Node.js</span></div><a href="#contact"
+              class="service-link" onclick="scrollToSection('contact'); return false;" id="svc-link-2">Learn More <i
+                class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="service-card reveal" id="svc-card-3">
+            <div class="service-icon purple-grad"><i class="fas fa-desktop"></i></div>
+            <h3 class="service-title">Desktop Apps</h3>
+            <p class="service-desc">Powerful cross-platform desktop software for Windows, macOS, and Linux. Built for
+              performance, reliability, and seamless user experiences.</p>
+            <div class="service-tags"><span>Electron</span><span>Tauri</span><span>.NET</span></div><a href="#contact"
+              class="service-link" onclick="scrollToSection('contact'); return false;" id="svc-link-3">Learn More <i
+                class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="service-card ai-service-card reveal" id="svc-card-4">
+            <div class="service-icon orange-grad"><i class="fas fa-robot"></i></div>
+            <div class="ai-badge-chip">&#9889; AI Native</div>
+            <h3 class="service-title">AI Integration &amp; LLMs</h3>
+            <p class="service-desc">Integrate cutting-edge AI &amp; ML into your workflows. Intelligent chatbots,
+              predictive analytics, computer vision, RAG systems, and custom LLM pipelines.</p>
+            <div class="service-tags"><span>GPT-4</span><span>Gemini</span><span>LangChain</span></div><a
+              href="#contact" class="service-link" onclick="scrollToSection('contact'); return false;"
+              id="svc-link-4">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="service-card reveal" id="svc-card-5">
+            <div class="service-icon dark-grad"><i class="fas fa-cogs"></i></div>
+            <h3 class="service-title">Task Automation</h3>
+            <p class="service-desc">Eliminate manual work with AI-powered automation. Streamline business operations,
+              reduce errors, and boost productivity with smart workflows.</p>
+            <div class="service-tags"><span>RPA</span><span>Python</span><span>n8n</span></div><a href="#contact"
+              class="service-link" onclick="scrollToSection('contact'); return false;" id="svc-link-5">Learn More <i
+                class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="service-card service-card-dark reveal" id="svc-card-6">
+            <div class="service-icon white-glass"><i class="fas fa-handshake"></i></div>
+            <h3 class="service-title white-text">Custom Solutions</h3>
+            <p class="service-desc light-text">Have a unique challenge? We architect and deliver bespoke, tailored
+              software systems engineered for your exact business requirements.</p>
+            <div class="service-tags dark-tags"><span>Consulting</span><span>Architecture</span><span>DevOps</span>
+            </div><a href="#contact" class="service-link cyan-link" onclick="scrollToSection('contact'); return false;"
+              id="svc-link-6">Bespoke Consulting <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="tech-stack" class="tech-section scroll-mt-24">
+      <div class="section-container">
+        <div class="section-header">
+          <div class="section-badge"><i class="fas fa-code"></i><span>Tech Stack</span></div>
+          <h2 class="section-title">Powered by <span class="gradient-text">Modern Technologies</span></h2>
+          <p class="section-desc">We use the latest and most powerful tools to build exceptional products</p>
+        </div>
+        <div class="tech-scroll-wrapper">
+          <div class="tech-scroll-track" id="tech-track">
+            <div class="tech-pill"><i class="fab fa-react"></i> React</div>
+            <div class="tech-pill"><i class="fab fa-node-js"></i> Node.js</div>
+            <div class="tech-pill"><i class="fab fa-python"></i> Python</div>
+            <div class="tech-pill"><i class="fas fa-database"></i> PostgreSQL</div>
+            <div class="tech-pill"><i class="fab fa-aws"></i> AWS</div>
+            <div class="tech-pill"><i class="fas fa-robot"></i> OpenAI</div>
+            <div class="tech-pill"><i class="fab fa-docker"></i> Docker</div>
+            <div class="tech-pill"><i class="fas fa-fire"></i> Firebase</div>
+            <div class="tech-pill"><i class="fas fa-brain"></i> TensorFlow</div>
+            <div class="tech-pill"><i class="fab fa-js"></i> TypeScript</div>
+            <div class="tech-pill"><i class="fas fa-mobile-alt"></i> Flutter</div>
+            <div class="tech-pill"><i class="fas fa-server"></i> FastAPI</div>
+            <div class="tech-pill"><i class="fab fa-react"></i> React</div>
+            <div class="tech-pill"><i class="fab fa-node-js"></i> Node.js</div>
+            <div class="tech-pill"><i class="fab fa-python"></i> Python</div>
+            <div class="tech-pill"><i class="fas fa-database"></i> PostgreSQL</div>
+            <div class="tech-pill"><i class="fab fa-aws"></i> AWS</div>
+            <div class="tech-pill"><i class="fas fa-robot"></i> OpenAI</div>
+            <div class="tech-pill"><i class="fab fa-docker"></i> Docker</div>
+            <div class="tech-pill"><i class="fas fa-fire"></i> Firebase</div>
+            <div class="tech-pill"><i class="fas fa-brain"></i> TensorFlow</div>
+            <div class="tech-pill"><i class="fab fa-js"></i> TypeScript</div>
+            <div class="tech-pill"><i class="fas fa-mobile-alt"></i> Flutter</div>
+            <div class="tech-pill"><i class="fas fa-server"></i> FastAPI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="internships" class="intern-spotlight-section scroll-mt-24">
+      <div class="section-container">
+        <div class="intern-spotlight-card reveal">
+          <div class="intern-spotlight-content">
+            <div class="intern-eyebrow">
+              <span class="intern-eyebrow-line" aria-hidden="true"></span>
+              <span>STUDENT INTERNSHIP PROGRAM &middot; 3 MONTHS ON-SITE</span>
+            </div>
+            <h2 class="intern-spotlight-title">
+              Build real products with <span class="intern-hero-accent">on-site mentorship.</span>
+            </h2>
+            <p class="intern-spotlight-desc">
+              Our mission at Sriscart Technologies Pvt. Ltd. is to bridge classroom learning and real software
+              engineering. Join our <strong>3-month on-site internship</strong> in Software Development, Full-Stack
+              Development, AI &amp; Automation, UI/UX Design, Data Science, or Mobile Application (Android / iOS).
+            </p>
+            <div class="intern-spotlight-actions">
+              <a href="/internship/internships.html#internship-apply" class="intern-btn-primary" id="home-intern-apply">
+                <span>Apply for Internship</span>
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="/internship/internships.html" class="intern-btn-secondary" id="home-intern-explore">Explore Roles &amp; Details</a>
+              <a href="/internship/internships.html#internship-terms" class="intern-btn-secondary" id="home-intern-terms">Terms &amp; Conditions</a>
+            </div>
+          </div>
+          <div class="intern-spotlight-stats">
+            <div class="intern-meta-card">
+              <div class="intern-meta-value">6</div>
+              <div class="intern-meta-label">open internship tracks</div>
+            </div>
+            <div class="intern-meta-card">
+              <div class="intern-meta-value">3 Months</div>
+              <div class="intern-meta-label">hands-on training</div>
+            </div>
+            <div class="intern-meta-card">
+              <div class="intern-meta-value">On-Site</div>
+              <div class="intern-meta-label">in-office collaboration</div>
+            </div>
+            <div class="intern-meta-card">
+              <div class="intern-meta-value">Certificate</div>
+              <div class="intern-meta-label">&amp; LOR on completion</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="contact-section scroll-mt-24">
+      <div class="section-container">
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <div class="section-badge"><i class="fas fa-paper-plane"></i><span>Get In Touch</span></div>
+            <h2 class="section-title">Let's Build Something <span class="gradient-text">Amazing Together</span></h2>
+            <p class="contact-intro">Have a project in mind? Tell us about your requirements and we'll get back to you
+              within 24 hours with a detailed engineering proposal.</p>
+            <div class="contact-items">
+              <div class="contact-item" id="contact-email">
+                <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+                <div class="contact-item-content">
+                  <div class="contact-item-label">Email Us</div>
+                  <a href="mailto:contact@sriscart.live?subject=Project%20Inquiry%20-%20Sriscart%20Technologies%20Pvt.%20Ltd."
+                    class="contact-item-value">contact@sriscart.live</a>
+                  <a href="mailto:contact@sriscart.live?subject=Careers%20-%20Sriscart%20Technologies%20Pvt.%20Ltd."
+                    class="contact-item-value"><span class="contact-tag">Careers</span> contact@sriscart.live</a>
+                </div>
+              </div>
+              <div class="contact-item" id="contact-phone">
+                <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+                <div class="contact-item-content">
+                  <div class="contact-item-label">Call &amp; WhatsApp</div>
+                  <a href="tel:+919415461062" class="contact-item-value">+91 94154 61062</a>
+                  <a href="https://wa.me/919415461062?text=Hello%20Sriscart%20Technologies%20Pvt.%20Ltd.%2C%20I%20would%20like%20to%20discuss%20a%20project."
+                    target="_blank" rel="noopener noreferrer" class="contact-item-value"><span
+                      class="contact-tag">WhatsApp</span> Chat with Sriscart</a>
+                </div>
+              </div>
+              <div class="contact-item" id="contact-location">
+                <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="contact-item-content">
+                  <div class="contact-item-label">Location</div><span class="contact-item-value">DLF SEZ, Floors 8
+                    &amp; 9, DLF Cyber City Road, DLF Phase 3, Sector 135, Noida, 201304</span>
+                </div>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="#contact" onclick="handleSocialClick(event, 'LinkedIn')" class="social-link" id="social-linkedin"
+                aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+              <a href="#contact" onclick="handleSocialClick(event, 'Instagram')" class="social-link"
+                id="social-instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#contact" onclick="handleSocialClick(event, 'Twitter')" class="social-link" id="social-twitter"
+                aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="https://wa.me/919415461062?text=Hello%20Sriscart%20Technologies%20Pvt.%20Ltd.%2C%20I%20would%20like%20to%20discuss%20a%20project."
+                target="_blank" rel="noopener noreferrer" class="social-link" id="social-whatsapp"
+                aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="contact-form-card reveal-right">
+            <form id="contact-form" class="contact-form" onsubmit="handleFormSubmit(event)" novalidate>
+              <div class="form-group">
+                <label for="form-name" class="form-label">Full Name</label>
+                <input type="text" id="form-name" name="name" required class="form-input" placeholder="Your Full Name"
+                  autocomplete="name" />
+                <span class="form-error" id="err-name" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="form-email" class="form-label">Email Address</label>
+                <input type="email" id="form-email" name="email" required class="form-input"
+                  placeholder="you@company.com" autocomplete="email" />
+                <span class="form-error" id="err-email" aria-live="polite"></span>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-phone" class="form-label">Phone (Optional)</label>
+                  <input type="tel" id="form-phone" name="phone" class="form-input" placeholder="+91 XXXXX XXXXX" />
+                </div>
+                <div class="form-group">
+                  <label for="form-service" class="form-label">Service Interested In</label>
+                  <select id="form-service" name="service" required class="form-input form-select">
+                    <option value="">Select a service</option>
+                    <option value="Mobile Apps">Mobile Apps</option>
+                    <option value="Web Applications">Web Applications</option>
+                    <option value="Desktop Apps">Desktop Apps</option>
+                    <option value="AI Integration & LLMs">AI Integration &amp; LLMs</option>
+                    <option value="Task Automation">Task Automation</option>
+                    <option value="Custom Solution">Custom Solution</option>
+                  </select>
+                  <span class="form-error" id="err-service" aria-live="polite"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="form-budget" class="form-label">Project Budget</label>
+                <select id="form-budget" name="budget" class="form-input form-select">
+                  <option value="">Select budget range</option>
+                  <option value="Below Rs.1 Lakh">Below Rs.1 Lakh</option>
+                  <option value="Rs.1L - Rs.5L">Rs.1L - Rs.5L</option>
+                  <option value="Rs.5L - Rs.20L">Rs.5L - Rs.20L</option>
+                  <option value="Rs.20L+">Rs.20L+</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="form-message" class="form-label">Project Details</label>
+                <textarea id="form-message" name="message" rows="4" required class="form-input form-textarea"
+                  placeholder="Tell us about your project, goals, and any specific requirements..."></textarea>
+                <span class="form-error" id="err-message" aria-live="polite"></span>
+              </div>
+              <button type="submit" class="form-submit-btn" id="submit-btn"><span id="btn-text">Send Message</span><i
+                  class="fas fa-paper-plane" id="btn-icon"></i></button>
+              <div class="form-success" id="form-success" style="display:none;" role="status" aria-live="polite">
+                <div class="form-success-head">
+                  <i class="fas fa-check-circle"></i>
+                  <span id="form-success-text">Message ready! We'll get back to you within 24 hours.</span>
+                </div>
+                <div class="form-success-actions" id="form-success-actions">
+                  <a id="success-email-link" href="#" class="form-action-link"><i class="fas fa-envelope"></i> Send via Email</a>
+                  <a id="success-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="form-action-link"><i class="fab fa-whatsapp"></i> Send via WhatsApp</a>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" onclick="window.scrollTo({top:0,behavior:'smooth'}); return false;" class="footer-brand-link"
+            aria-label="Sriscart Technologies Pvt. Ltd. Home">
+            <img src="/internship/sriscart-logo.svg" alt="Sriscart Technologies Pvt. Ltd. Logo" class="brand-icon-img" />
+            <span class="brand-wordmark brand-wordmark-dark">
+              <span class="brand-name">Sriscart</span>
+              <span class="brand-sub">TECHNOLOGIES PVT. LTD.</span>
+            </span>
+          </a>
+          <p class="footer-brand-desc">Building AI-native software architectures that drive business growth through
+            intelligent engineering and smart automation.</p>
+          <div class="footer-social">
+            <a href="#contact" onclick="handleSocialClick(event, 'LinkedIn')" class="footer-social-link"
+              aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#contact" onclick="handleSocialClick(event, 'Instagram')" class="footer-social-link"
+              aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#contact" onclick="handleSocialClick(event, 'Twitter')" class="footer-social-link"
+              aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="https://wa.me/919415461062?text=Hello%20Sriscart%20Technologies%20Pvt.%20Ltd.%2C%20I%20would%20like%20to%20discuss%20a%20project."
+              target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="WhatsApp"><i
+                class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services" onclick="scrollToSection('services'); return false;">Mobile Apps</a></li>
+            <li><a href="#services" onclick="scrollToSection('services'); return false;">Web Applications</a></li>
+            <li><a href="#services" onclick="scrollToSection('services'); return false;">Desktop Apps</a></li>
+            <li><a href="#services" onclick="scrollToSection('services'); return false;">AI Integration</a></li>
+            <li><a href="#services" onclick="scrollToSection('services'); return false;">Task Automation</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#about" onclick="scrollToSection('about'); return false;">About Us</a></li>
+            <li><a href="#why-us" onclick="scrollToSection('why-us'); return false;">Why Choose Us</a></li>
+            <li><a href="#tech-stack" onclick="scrollToSection('tech-stack'); return false;">Tech Stack</a></li>
+            <li><a href="/internship/internships.html">Internships (3-Month On-Site)</a></li>
+            <li><a href="/internship/internships.html#internship-terms">Internship Terms &amp; Conditions</a></li>
+            <li><a href="#contact" onclick="scrollToSection('contact'); return false;">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Contact</h4>
+          <div class="footer-contact-list">
+            <a href="mailto:contact@sriscart.live?subject=Project%20Inquiry%20-%20Sriscart%20Technologies%20Pvt.%20Ltd."
+              class="footer-contact-item"><i class="fas fa-envelope"></i>
+              contact@sriscart.live</a>
+            <a href="mailto:contact@sriscart.live?subject=Careers%20-%20Sriscart%20Technologies%20Pvt.%20Ltd."
+              class="footer-contact-item"><i class="fas fa-briefcase"></i>
+              Careers: contact@sriscart.live</a>
+            <a href="tel:+919415461062" class="footer-contact-item"><i class="fas fa-phone"></i> +91 94154 61062</a>
+            <a href="https://wa.me/919415461062?text=Hello%20Sriscart%20Technologies%20Pvt.%20Ltd.%2C%20I%20would%20like%20to%20discuss%20a%20project."
+              target="_blank" rel="noopener noreferrer" class="footer-contact-item"><i class="fab fa-whatsapp"></i>
+              WhatsApp: +91 94154 61062</a>
+            <span class="footer-contact-item"><i class="fas fa-map-marker-alt"></i>
+              DLF SEZ, Floors 8 &amp; 9, DLF Cyber City Road, DLF Phase 3, Sector 135, Noida, 201304</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Sriscart Technologies Pvt. Ltd. All rights reserved.</p>
+        <p class="footer-tagline">&#x1F916; AI-Native from the ground up</p>
+      </div>
+    </div>
+  </footer>
+  <div class="ai-float-wrap" id="ai-float-wrap">
+    <button class="ai-float-btn" id="ai-float-btn" aria-label="Open AI Assistant" aria-expanded="false"
+      onclick="toggleAIChat()">
+      <span class="ai-sonar ai-sonar-1" aria-hidden="true"></span>
+      <span class="ai-sonar ai-sonar-2" aria-hidden="true"></span>
+      <img src="/internship/ai-assistant.jpg" alt="Sriscart AI Assistant" class="ai-float-img" />
+      <span class="ai-float-tooltip">AI Assistant</span>
+    </button>
+  </div>
+  <div class="ai-chat-popup" id="ai-chat-popup" role="dialog" aria-labelledby="chat-title" aria-modal="true">
+    <div class="ai-chat-header">
+      <div class="ai-chat-avatar"><img src="/internship/ai-assistant.jpg" alt="Sriscart AI" /><span class="ai-online-dot"
+          aria-hidden="true"></span></div>
+      <div class="ai-chat-info">
+        <div class="ai-chat-name" id="chat-title">Sriscart AI Assistant</div>
+        <div class="ai-chat-status">Online &middot; Replies instantly</div>
+      </div>
+      <button class="ai-chat-close" onclick="toggleAIChat()" aria-label="Close AI chat"><i
+          class="fas fa-times"></i></button>
+    </div>
+    <div class="ai-chat-body" id="ai-chat-body">
+      <div class="ai-msg ai-msg-bot">
+        <div class="ai-msg-bubble">&#x1F44B; Hello! I'm Sriscart's AI Assistant. How can I help you today? I can answer
+          questions about our services, pricing, or help you get started on your project!</div>
+      </div>
+    </div>
+    <div class="ai-chat-suggestions" id="ai-suggestions">
+      <button class="ai-suggestion-btn" onclick="sendSuggestion(this)" id="sug-1">&#x1F4A1; What services do you offer?</button>
+      <button class="ai-suggestion-btn" onclick="sendSuggestion(this)" id="sug-2">&#x1F4B0; How is pricing structured?</button>
+      <button class="ai-suggestion-btn" onclick="sendSuggestion(this)" id="sug-3">&#x1F916; Tell me about AI integration</button>
+      <button class="ai-suggestion-btn" onclick="sendSuggestion(this)" id="sug-4">&#x1F393; Tell me about the 3-month internship</button>
+    </div>
+    <div class="ai-chat-input-row">
+      <input type="text" id="ai-chat-input" class="ai-chat-input" placeholder="Ask me anything..."
+        onkeydown="handleChatKeydown(event)" aria-label="Chat message input" />
+      <button class="ai-chat-send" onclick="sendChatMessage()" id="ai-send-btn" aria-label="Send message"><i
+          class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+  <div id="toast-banner" class="toast-banner" role="status" aria-live="polite"></div>
+  <button class="back-to-top" id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})"
+    aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+  <script src="/internship/script.js"></script>
+</body>
+
+</html>

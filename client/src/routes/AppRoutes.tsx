@@ -22,6 +22,7 @@ import Wishlist from "../pages/Wishlist";
 
 // Heavy Views & guards (lazy-loaded to reduce bundle size)
 const TrackOrder = lazy(() => import("../pages/TrackOrder"));
+const InternshipPortal = lazy(() => import("../pages/InternshipPortal"));
 const SellerGuard = lazy(() => import("../components/layouts/SellerGuard"));
 const AddProduct = lazy(() => import("../pages/seller/AddProduct"));
 const ProductList = lazy(() => import("../pages/seller/ProductList"));
@@ -53,6 +54,11 @@ const AppRoutes = () => {
   return (
     <Suspense fallback={<SuspenseSpinner />}>
       <Routes>
+        <Route path={ROUTES.INTERNSHIP} element={<InternshipPortal />} />
+        <Route
+          path={ROUTES.INTERNSHIP_PROGRAMS}
+          element={<InternshipPortal page="internships.html" />}
+        />
         <Route element={<RootLayout />}>
           {/* Client Routes */}
           <Route element={<ClientLayout />}>

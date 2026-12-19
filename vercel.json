@@ -27,7 +27,15 @@
       "dest": "/client/assets/$1"
     },
     {
-      "src": "/(.*\\.(?:ico|png|svg|jpg|jpeg|webp|css|js|json|txt))",
+      "src": "/internship/?",
+      "dest": "/client/internship/index.html"
+    },
+    {
+      "src": "/internship/internships/?",
+      "dest": "/client/internship/internships.html"
+    },
+    {
+      "src": "/(.*\\.(?:ico|png|svg|jpg|jpeg|webp|css|js|json|txt|html))",
       "dest": "/client/$1"
     },
     {
