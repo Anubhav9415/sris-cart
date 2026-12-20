@@ -91,7 +91,7 @@ const Footer: React.FC = () => {
             <div className="space-y-1.5 text-xs text-gray-600">
               <p className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-amber-500 shrink-0" />
-                <span>Uma Society, Ajwa Road, Vadodara, Gujarat - 390019</span>
+                <span>DLF SEZ, Floors 8 &amp; 9, DLF Cyber City Road, DLF Phase 3, Sector 135, Noida, 201304, India</span>
               </p>
               <p className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-amber-500 shrink-0" />
@@ -99,7 +99,7 @@ const Footer: React.FC = () => {
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-amber-500 shrink-0" />
-                <span>supportsriscart@gmail.com</span>
+                <span>contact@sriscart.live</span>
               </p>
             </div>
           </div>

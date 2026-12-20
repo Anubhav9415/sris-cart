@@ -57,8 +57,8 @@ const Contact = () => {
               <div>
                 <h3 className="font-semibold text-gray-800 text-sm">Our Location</h3>
                 <p className="text-gray-500 text-xs sm:text-sm mt-1">
-                  Uma Society, Ajwa Road,<br />
-                  Vadodara, Gujarat 390019
+                  DLF SEZ, Floors 8 &amp; 9, DLF Cyber City Road,<br />
+                  DLF Phase 3, Sector 135, Noida, 201304, India
                 </p>
               </div>
             </div>
@@ -85,7 +85,7 @@ const Contact = () => {
               <div>
                 <h3 className="font-semibold text-gray-800 text-sm">Email Support</h3>
                 <p className="text-gray-500 text-xs sm:text-sm mt-1 hover:text-primary transition-colors">
-                  <a href="mailto:supportsriscart@gmail.com">supportsriscart@gmail.com</a>
+                  <a href="mailto:contact@sriscart.live">contact@sriscart.live</a>
                 </p>
               </div>
             </div>

@@ -38,9 +38,9 @@ async function generateSmartLocalReply(message) {
   ) {
     return (
       "📍 **SrisCart Store & Contact Details:**\n\n" +
-      "• **Address:** Uma Society, Ajwa Road, Vadodara, Gujarat 390019\n" +
+      "• **Address:** DLF SEZ, Floors 8 & 9, DLF Cyber City Road, DLF Phase 3, Sector 135, Noida, 201304, India\n" +
       "• **Phone:** [+91 96960 89688](tel:+919696089688) (Mon – Sat: 9:00 AM – 8:00 PM)\n" +
-      "• **Email:** supportsriscart@gmail.com\n" +
+      "• **Email:** contact@sriscart.live\n" +
       "• **Working Hours:** Daily 7:00 AM – 10:00 PM\n\n" +
       "Feel free to call or email our support team anytime!"
     );
@@ -94,7 +94,7 @@ async function generateSmartLocalReply(message) {
     return (
       "🔄 **Return & Refund Policy:**\n\n" +
       "We guarantee 100% farm-fresh quality! If any item arrives damaged or not up to standard, we provide an **instant replacement or full refund**.\n\n" +
-      "Reach out to us at **supportsriscart@gmail.com** or call **+91 96960 89688** with your Order ID."
+      "Reach out to us at **contact@sriscart.live** or call **+91 96960 89688** with your Order ID."
     );
   }
 
@@ -242,9 +242,9 @@ Your job is to assist customers shopping on SrisCart.
 Answer user questions about our inventory, suggest products, and provide helpful recipe ideas.
 
 Store Details:
-- Location: Uma Society, Ajwa Road, Vadodara, Gujarat 390019
+- Location: DLF SEZ, Floors 8 & 9, DLF Cyber City Road, DLF Phase 3, Sector 135, Noida, 201304, India
 - Phone: +91 96960 89688 (Mon-Sat: 9:00 AM - 8:00 PM)
-- Email: supportsriscart@gmail.com
+- Email: contact@sriscart.live
 - Delivery Hours: Daily 7:00 AM - 10:00 PM
 - Delivery time is under 30 minutes (express) and is 100% free!
 - Payments: Cash On Delivery (COD) or Online via Stripe.
